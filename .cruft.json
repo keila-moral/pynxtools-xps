@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/FAIRmat-NFDI/pynxtools-plugin-template.git",
-  "commit": "5beb3a70ec3f1fda67e13de05ebb74cf9237f59d",
+  "commit": "d4ad301c435f6773c5ade236ef28d22efa9693aa",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -29,7 +29,7 @@
         "*.html"
       ],
       "_template": "https://github.com/FAIRmat-NFDI/pynxtools-plugin-template.git",
-      "_commit": "5beb3a70ec3f1fda67e13de05ebb74cf9237f59d"
+      "_commit": "d4ad301c435f6773c5ade236ef28d22efa9693aa"
     }
   },
   "directory": null
